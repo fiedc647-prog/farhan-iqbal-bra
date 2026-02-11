@@ -1,0 +1,7 @@
+{
+  "name": "FARHAN IQBAL BRA",
+  "description": "A comprehensive recovery business management system featuring dashboard analytics, sales installment logic, expense tracking, and AI-driven business assessments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

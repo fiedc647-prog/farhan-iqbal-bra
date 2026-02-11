@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FARHAN IQBAL BRA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Outfit', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                50: '#fff7ed',
+                100: '#ffedd5',
+                200: '#fed7aa',
+                300: '#fdba74',
+                400: '#fb923c',
+                500: '#f97316',
+                600: '#ea580c',
+                700: '#c2410c',
+                800: '#9a3412',
+                900: '#7c2d12',
+              },
+              slate: {
+                850: '#1e293b', 
+                900: '#0f172a',
+                950: '#020617',
+              }
+            },
+            boxShadow: {
+              'glow': '0 0 20px rgba(249, 115, 22, 0.4)',
+              'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.37)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f8fafc;
+        font-family: 'Outfit', sans-serif;
+      }
+      /* Custom scrollbar for modern feel */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1; 
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8; 
+      }
+
+      /* Hide spin buttons for input type number */
+      input::-webkit-outer-spin-button,
+      input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+      }
+      input[type=number] {
+        -moz-appearance: textfield;
+      }
+      
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      /* PRINT STYLES - Optimized for A4 Receipts/Reports */
+      @media print {
+        @page {
+          margin: 0.5cm;
+          size: A4;
+        }
+        
+        /* Hide UI Elements */
+        aside, 
+        header, 
+        button, 
+        .no-print,
+        ::-webkit-scrollbar {
+          display: none !important;
+        }
+
+        /* Layout Adjustments */
+        body, main {
+          background-color: white !important;
+          height: auto !important;
+          overflow: visible !important;
+          padding: 0 !important;
+          margin: 0 !important;
+        }
+
+        /* Container Overrides */
+        div {
+          overflow: visible !important;
+          box-shadow: none !important;
+          border-color: #e2e8f0 !important;
+        }
+
+        /* Card Flattening */
+        .bg-white, .bg-slate-50, .glass-panel {
+          background: white !important;
+          border: 1px solid #cbd5e1 !important;
+        }
+
+        /* Text Contrast */
+        .text-slate-500, .text-slate-400 {
+          color: #475569 !important;
+        }
+        .text-white {
+          color: #0f172a !important; /* Invert white text to dark for printing */
+        }
+        .bg-slate-900 {
+          background-color: white !important;
+          color: black !important;
+          border-bottom: 2px solid black !important;
+        }
+
+        /* Table Optimization */
+        table {
+          width: 100% !important;
+          border-collapse: collapse !important;
+        }
+        th, td {
+          padding: 8px 4px !important;
+          border-bottom: 1px solid #e2e8f0 !important;
+          font-size: 10pt !important;
+        }
+        thead {
+          display: table-header-group;
+        }
+        tr {
+          break-inside: avoid;
+        }
+
+        /* Specific Print Header */
+        body::before {
+          content: "FARHAN IQBAL RECOVERY SYSTEM - OFFICIAL REPORT";
+          display: block;
+          text-align: center;
+          font-size: 14pt;
+          font-weight: bold;
+          margin-bottom: 20px;
+          border-bottom: 2px solid black;
+          padding-bottom: 10px;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+    "date-fns": "https://esm.sh/date-fns@^4.1.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
